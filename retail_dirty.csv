@@ -1,7 +1,7 @@
 Transaction_ID,Date,Category,Item,Price,Quantity,Payment_Method,Customer_Age,Customer_Gender,Total_Spent
 TXN-0185,02/08/2022,Clothing,Shoes,404.93,2,N/A,69,female,$809.86
 TXN-0024,11/07/2024,NULL,Sofa,176.54,9,CASH,43,Female,1588.86
-TXN-0070,2024-11-28,Toys,Ball,317.08,9 units,CASH,63,N/A,$2853.72
+TXN-0070,2024-11-28,Toys,Ball,317.08,5 units,CASH,63,N/A,$2853.72
 TXN-0049,14-12-2023,Beauty,Mascara,326.27,one,,??,Female,1794.49
 TXN-0092,2024-09-21,Sports,Tennis Racket,0,4,Paypal,twelve,Male,$1553.64
 TXN-0130,22/09/2022,Books,Cookbook,-299.56,6,,33,Femme,$1797.36
