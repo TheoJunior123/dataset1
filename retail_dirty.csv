@@ -1,0 +1,419 @@
+Transaction_ID,Date,Category,Item,Price,Quantity,Payment_Method,Customer_Age,Customer_Gender,Total_Spent
+TXN-0185,02/08/2022,Clothing,Shoes,404.93,2,N/A,69,female,$809.86
+TXN-0024,11/07/2024,NULL,Sofa,176.54,9,CASH,43,Female,1588.86
+TXN-0070,2024-11-28,Toys,Ball,317.08,9 units,CASH,63,N/A,$2853.72
+TXN-0049,14-12-2023,Beauty,Mascara,326.27,one,,??,Female,1794.49
+TXN-0092,2024-09-21,Sports,Tennis Racket,0,4,Paypal,twelve,Male,$1553.64
+TXN-0130,22/09/2022,Books,Cookbook,-299.56,6,,33,Femme,$1797.36
+TXN-0003,03/13/2024,Furniture,Chair,190.89,6,CB,40,Female,1145.34
+txn81,15/02/2023,Electroncs,Mascara,999999,10,Credit Card,38,Homme,3542.22
+TXN-0200,27/07/2024,FURNITURE,  Sofa,404.37,7,Cash,,Femme,-2830.59
+TXN-XXXX,03/08/2024,Toys,Doll,N/A,3,Chèque,63,NULL,0
+TXN-0140,28/06/2022,FURNITURE,Sofa,449.8,10,credit card,60,Male,
+TXN-0119,18/03/2023,sports,YOGA MAT,0,2,Chèque,,Male,718.2
+TXN-0093,17/06/2022,Food,Cheese,177.38,10,cash,44 ans,Male,1773.8
+TXN-0158,07/07/2024,Books,None,310.27,,CREDIT CARD,18.0,Female,2047.78
+TXN-0131,28-12-2022,food,Bread,470.87,7,paypal,??,N/A,3296.09
+TXN-0128,2023-11-26,Food,bread,0,9,Credit Card,45,Female,2090.7
+132,,SPORTS,N/A,265.7,7 units,Credit Card,33,Female,1859.9
+TXN-0086,03/13/2024,Books,Comic,91.0,4,Credit Card,39,Female,365.44
+TXN-0194,26-02-2024,Clothing,jacket,491.21,0,Debit Card,58,Male,1473.63
+TXN_139,12/28/2024,Furniture,Desk,999999,one,cash,48,Male,1715.04
+TXN-0170,17/01/2023,NULL,Banana,248.2,2,Paypal,33,Homme,"496,4"
+TXN-0176,2022-11-17,N/A,Shampoo,0,3 units,PayPal,29,male,577.23
+TXN-0019,04/12/2024,Food,Cheese  ,0,2,Cash,26,Female,0
+TXN-0144,03/06/2024,Sports,Weights,279.15,999,Cash,44,Male,2763.59
+txn164,22/01/2022,Toys,Puzzle,274.33,3,Debit Card,-5,Female,822.99
+TXN-0172,18/06/2023,Electronics,Tablet,0,2,credit card,50,Male,86.34
+TXN-XXXX,28/03/2022,,???,442.23,,CREDIT CARD,57,Male,3095.61
+TXN-0148,28/07/2024,Sports,Yoga Mat,999999,10,Cash,-5,Male,582.7
+TXN-0041,18/09/2023,Clothing,???,346.35,one,PayPal,twelve,male,1904.93
+TXN-0064,14/11/2022,Clothing,Hat,0,NULL,N/A,41,Female,
+TXN-0088,12/11/2024,Toys,Car,"118,15",4,Paypal,150,NULL,
+TXN-0030,22/09/2024,Food,Cheese,125.72,2,Chèque,NULL,F,0
+TXN-0075,22 7 2023,Toys,Puzzle,999999,10,Cash,56,Male,3887.4
+TXN-0116,20/08/2022,Electronics,Headphones,0,6,Debit Card,52,FEMALE,"2737,08"
+,06/12/2023,Electronics,Headphones,$441.29,3,PayPal,20,Female,1323.87
+TXN-0101,11/11/2023,TOYS,Car,108.46,10 units,Chèque,twelve,Female,1084.6
+TXN-0020,02/01/2023,NULL,Ball,"245,03",1,Debit Card,??,Female,245.03
+TXN-0017,,Clothing,Hat  ,$297.86,10,debit card,23,Female,2978.6
+,2023-04-01,Sports,N/A,-108.96,9,PayPal,25,FEMALE,980.64
+TXN-0046,26/11/2024,,  Table,2.83,8,Debit Card,N/A,Female,22.64
+TXN-0173,2023-08-06,NULL,T-Shirt,462.42,2,Debit Card,47,Male,924.84
+TXN-0159,18/06/2024,Clothing,Jacket,18.0,4,Credit Card,52,m,$71.2
+TXN-0193,26/10/2022,Furnitur,Cheese,196.71,10,Debit Card,N/A,Male,1967.1
+TXN-0105,,N/A,Tablet,-467.46,4,Cash,40,Other,1869.84
+,28/05/2024,SPORTS,N/A,122.79,10.5,PayPal,43,Male,1227.9
+TXN-0001,22/12/2024,Furniture,Chair,371.16,4,cash,32,Male,1633.1
+TXN-0135,,NULL,Textbook,190.85,0,Chèque,,Female,763.4
+TXN-0002,08/08/2024,N/A,Table,117.48,10,CASH,19,,1174.8
+TXN-0159,18/06/2024,Clothing,Jacket,18.0,4,Credit Card,52,m,$71.2
+TXN-0027,15/08/2024,CLOTHING,Shoes,393.19,10,PayPal,twelve,Femme,3931.9
+TXN-XXXX,06/12/2023,Toys,Doll,373.76,0,PayPal,24,Male,2616.32
+,26/12/2024,Sports,Yoga Mat,-467.69,N/A,Debit Card,29,Male,"1403,07"
+TXN-XXXX,,Books,Novel,208.32,,Credit Card,50,Female,1458.24
+TXN-0044,16/02/2024,Electroncs,Laptop,127.36,8,PayPal,25,Male,1120.77
+TXN-0121,,Books,,227.99,0,Credit Card,51,m,2051.91
+TXN-XXXX,07/12/2023,Clothing,Jacket,0,9,Credit Card,66,FEMALE,
+TXN-0015,07/05/2022,Toys,Car,143.69,9,Credit Card,60,female,0
+TXN-0062,22/12/2024,Furniture,Desk,8.44,N/A,N/A,25,Female,83.56
+14,14/08/2023,food,Cheese,418.25,2,,66,Male,836.5
+TXN-0124,14/12/2024,Clothing,JEANS,999999,8 units,Debit Card,27,m,N/A
+TXN-0113,,Books,Cookbook,414.0,9,virement,49,Homme,3729.51
+TXN-0031,18-02-2022,N/A,N/A,"130,7",4,Paypal,58,Female,522.8
+TXN-0174,15 9 2023,Toys,Doll,187.0,5,Cash,64,Male,934.35
+TXN-0162,05/10/2024,Electronics,Phone,74.4,6,PAYPAL,33 ans,Female,-446.4
+TXN-0038,04/07/2023,Electroncs,Yoga Mat,999999,NULL,,18,Female,"215,22"
+TXN-XXXX,01/09/2024,Beauty,Cream,"9,34",9,Cash,53,F,92.47
+TXN-0169,28/11/2023,Toys,  Lego,125.21,10,Cash,56,FEMALE,0
+TXN-0123,02/11/2022,Electroncs,Ball,$361.85,one,CB,34,Female,-361.85
+TXN-0034,09/07/2023,Food,Apple,321.9,999,Cash,twelve,N/A,965.7
+txn110,14/03/2023,Food,N/A,248.2,8.5,Chèque,36,Male,1985.6
+TXN-0136,23/03/2022,Furniture,Chair,382.52,0,Cash,26.0,Other,2677.64
+TXN-0195,12/09/2023,Sports,,366.69,3,PayPal,NULL,Female,1100.07
+TXN-XXXX,21-02-2024,Clothing,Hat,242.23,8,PayPal,24,Female,1937.84
+TXN-XXXX,17/11/2023,Furniture,Chair,2.04,-1,Credit Card,22,Male,16.32
+TXN-0141,25/12/2022,Clothing,Hat,417.56,0,PayPal,61,M,2922.92
+TXN-0058,16/02/2022,Beauty,  Shampoo,N/A,3,Debit Card,22.0,Female,N/A
+TXN-0115,23/03/2024,Sports,Football,207.36,4 units,Cash,44 ans,,829.44
+TXN-0171,02/07/2024,Furniture,Chair,294.29,999,CASH,34,Other,-294.29
+TXN-0031,18-02-2022,N/A,N/A,"130,7",4,Paypal,58,Female,522.8
+TXN-0097,11/03/2023,Furniture,Sofa,"219,32",-1,,65,NULL,1535.24
+TXN-0016,,Books,Novel,26.5,8,Cash,50,Male,233.2
+TXN-0051,23/03/2023,Electronics,Tablet,219.9,8,CREDIT CARD,25,male,1759.2
+TXN-0174,15 9 2023,Toys,Doll,187.0,5,Cash,64,Male,934.35
+TXN-0060,,Electronics,Laptop,-451.84,1 units,Cash,37,Female,451.84
+TXN-0111,05/02/2023,Toys,Lego,194.09,,CASH,66,NULL,-1552.72
+TXN-0036,4-10-2022,Electroncs,Phone,64.42,2,PayPal,54,Male,-128.84
+TXN-0127,2023-09-06,NULL,Desk,17.32,,CASH,,Male,121.24
+TXN-0047,23-07-2023,Clothing,Jeans,454.33,3 units,Credit Card,??,Male,$1362.99
+TXN-0007,25/11/2023,Beauty,Mascara,-126.83,9,N/A,18,Male,1141.47
+TXN-0133,25-05-2023,Clothing,None,N/A,6,credit card,37,Male,N/A
+TXN-0005,7-11-2023,Electronics,  Headphones,999999,,Cash,32,Female,N/A
+TXN-0032,02/04/2023,Clothing,???,208.31,6,,52,N/A,-1249.86
+TXN-0147,20/12/2022,food,Dictionary,408.01,N/A,CB,26 ans,FEMALE,4080.1
+TXN-0177,03/09/2023,Sports,???,438.67,one,Debit Card,67,Female,2193.35
+TXN-0188,18-12-2022,Books,N/A,110.68,5,Debit Card,21,NULL,553.4
+TXN-0190,08/10/2022,Beauty,Mascara,155.56,8,Cash,,,1244.48
+TXN-0181,15/05/2022,TOYS,,463.12,7,Debit Card,62,Female,3241.84
+,25/05/2024,Beauty,Lipstick,423.86,6,credit card,53,female,2543.16
+txn179,07/09/2022,food,Bread,2.23,N/A,Cash,??,Female,$15.61
+TXN-0191,2024-12-12,Clothing,Jeans,171.36,999,Cash,69,NULL,514.08
+TXN-0198,3-08-2022,Beauty,???,28.67,1,,45,Homme,28.67
+TXN-0065,,Books,Novel,490.48,6,Cash,52.0,Female,2942.88
+TXN_91,15/10/2022,Food,Bread,-458.81,8,PayPal,62,Male,3670.48
+TXN-0040,03/04/2024,Books,None,440.33,NULL,Credit Card,,M,N/A
+TXN-0009,03/09/2022,Books,Dictionary,11.21,6,Credit Card,-5,Female,67.26
+TXN-0133,25-05-2023,Clothing,None,N/A,6,credit card,37,Male,N/A
+TXN-0157,16/11/2024,Electroncs,Weights,298.81,10,Credit Card,-5,F,2988.1
+TXN-0066,27/09/2022,food,???,393.71,,Cash,26,Male,1574.84
+TXN-0008,27/11/2024,NULL,Bread,485.98,3 units,Debit Card,50,Male,1603.73
+TXN_182,22/05/2024,Furniture,Table,226.0,6,Debit Card,150,Male,1353.6
+TXN-XXXX,01/02/2022,Beauty,Perfume,-299.62,7,Debit Card,65,Female,2097.34
+TXN_199,13/06/2022,Electroncs,shampoo,-46.93,9,Debit Card,N/A,Male,422.37
+TXN-0194,26-02-2024,Clothing,jacket,491.21,0,Debit Card,58,Male,1473.63
+TXN-0098,10/08/2024,Furnitur,  Camera,147.94,one,Debit Card,,Female,295.88
+63,21/07/2022,Books,Cookbook,$111.85,2,Debit Card,58,Female,246.07
+TXN-0095,21/03/2022,Books,Cookbook,170.26,3,PayPal,150,Female,510.78
+TXN-0053,10/12/2023,NULL,Laptop,139.21,7,Chèque,39 ans,Homme,N/A
+TXN-0197,11/04/2022,Electroncs,Football,0,-1,Cash,28,male,$2129.68
+TXN-0117,12/03/2023,Toys,doll,345.58,8,credit card,38,m,2764.64
+TXN-0167,04/06/2023,N/A,Football,239.63,-1,Chèque,42,Male,-958.52
+TXN-0057,11/15/2023,Toys,None,,3,Credit Card,,Female,"565,05"
+TXN-0025,,Sports,Bicycle,96.25,-1,credit card,63,Female,96.25
+TXN-0012,14-07-2023,Toys,Car,108.29,3,credit card,64,Female,0
+TXN_129,24/01/2023,Clothing,???,51.8,1,CASH,46,m,-51.8
+TXN-0163,27 4 2023,Toys,Puzzle,228.16,8,credit card,38,,"1825,28"
+,03/13/2024,CLOTHING,Jeans,286.54,4,Chèque,NULL,Female,1146.16
+TXN-0094,08/12/2024,Books,Comic,374.03,,Debit Card,68,Male,2468.6
+TXN-0186,05/01/2024,Sports,Football,999999,3,paypal,N/A,Female,533.82
+83,23/02/2024,Beauty,,76.7,1,Debit Card,0,Male,76.7
+txn114,17/11/2024,,ball,999999,1.5,Credit Card,55,Female,289.44
+TXN-0077,05/07/2024,Toys,Puzzle,61.31,-1,Credit Card,65,N/A,"490,48"
+TXN_35,21/02/2024,Toys,lego,235.94,9,Credit Card,21,Female,2123.46
+TXN-0059,20/12/2023,Toys,N/A,489.0,one,Cash,35,Other,"3423,0"
+TXN-0165,,Beauty,Cream,,N/A,Debit Card,30 ans,Male,12.88
+126,23-02-2024,Food,Cheese,231.99,5,PayPal,64,Male,1275.95
+,14/06/2024,NULL,Sofa,0,9,Cash,21,F,0
+TXN-0080,20/03/2024,food,Textbook,119.28,3,Credit Card,34.0,Male,357.84
+TXN_78,20/08/2024,Furnitur,Milk,10.84,2,PAYPAL,38,Female,21.68
+TXN-0087,27/12/2024,Books,Cookbook,66.83,7,CASH,NULL,Male,467.81
+TXN_6,22/07/2024,Electronics,Phone,372.87,-1,PayPal,34 ans,Female,$3355.83
+TXN-XXXX,09/01/2024,Food,Banana,N/A,one,PayPal,37,Female,2658.36
+TXN-0069,23/08/2022,FOOD,Apple,499.29,,PayPal,45,Male,3495.03
+TXN-0155,20/07/2024,Clothing,Shoes,58.31,NULL,PayPal,51,Female,-466.48
+TXN-0013,07/04/2024,,CHAIR,202.2,6,N/A,??,Male,1334.52
+TXN-0061,08/11/2024,Books,Cookbook,251.64,5,PayPal,28 ans,Femme,N/A
+TXN-0085,27/03/2024,Sports,Football,298.12,2,CB,37,female,596.24
+TXN-0192,21/06/2022,Electroncs,,151.93,3,Paypal,28,m,455.79
+TXN-0154,09/12/2022,Furnitur,Mascara,215.63,1,Credit Card,63,,215.63
+TXN-0103,17/07/2023,ELECTRONICS,Camera,442.29,NULL,PayPal,37,Female,884.58
+TXN-0037,23/05/2024,Sports,Weights,470.81,4,Cash,22,Male,-1883.24
+TXN-0104,14/09/2022,Electroncs,Mascara,173.24,9,Credit Card,58,F,1559.16
+TXN-0184,03/13/2024,Furniture,Desk,52.3,0,CASH,25,Male,156.9
+TXN-0115,23/03/2024,Sports,Football,207.36,4 units,Cash,44 ans,,829.44
+TXN-0010,18/12/2024,Beauty,Mascara,999999,9 units,N/A,56,Female,754.29
+TXN-0122,5/1/2023,,None,284.53,4,PayPal,twelve,,1138.12
+TXN-0156,04/04/2023,N/A,Tablet,459.45,10 units,Debit Card,23,Male,4594.5
+TXN-0147,20/12/2022,food,Dictionary,408.01,N/A,CB,26 ans,FEMALE,4080.1
+125,02/08/2022,Furniture,  Shelf,999999,9,Credit Card,50.0,Male,516.87
+TXN-0099,02/03/2022,Furniture,Desk,182.61,0,virement,19,Male,
+TXN-0068,17/04/2024,Furniture,Desk,999999,6,PayPal,50,Other,1349.76
+TXN-0106,21/04/2024,Books,Cookbook,,NULL,Debit Card,150,Male,"22,03"
+TXN-0089,10/02/2022,FOOD,Lego,321.12,6,CASH,150,Homme,1926.72
+TXN-0138,09/07/2022,Furniture,N/A,75.72,one,DEBIT CARD,,Female,302.88
+,7/13/2023,Furnitur,Tablet,351.79,,Cash,0,Female,1758.95
+,,Food,Cheese  ,325.53,8,Credit Card,-5,male,2604.24
+TXN-0145,22/07/2022,Toys,Car,999999,2,Credit Card,64,F,428.58
+28,26/04/2022,Books,NOVEL,409.48,4,Credit Card,61,Female,1637.92
+TXN-0026,14/11/2023,Toys,Car,164.0,5,credit card,53,Male,N/A
+TXN-0150,12/17/2024,Furniture,Chair,384.82,6,PayPal,28,Male,2308.92
+TXN-0178,05/01/2023,Clothing,Shoes  ,185.08,8,Credit Card,67,Other,1480.64
+TXN-0146,2024-06-13,Electronics,  Headphones,139.06,5,Debit Card,0,Male,$695.3
+TXN-0196,20-10-2023,Furniture,Chair,148.51,6,Cash,34,m,980.17
+TXN_39,25/08/2024,food,Puzzle,426.07,N/A,CB,twelve,Female,852.14
+TXN-0107,16/08/2022,Furnitur,Yoga Mat,227.59,1.5,,28,Female,
+TXN-0029,12/6/2024,Beauty,Cream,443.23,10,N/A,30,Female,4432.3
+108,20/07/2022,Books,Cookbook,-281.48,6,Cash,33,Female,1688.88
+,22/05/2023,Books,Textbook,46.97,4,Chèque,150,Female,187.88
+TXN-0151,,Clothing,Shoes,187.99,8,CB,67,Homme,"1503,92"
+TXN-0160,03/13/2024,Clothing,  Shoes,52.55,,virement,37,F,210.2
+TXN-0180,21/07/2022,,Dictionary,487.31,2,credit card,55,Male,974.62
+TXN-0004,7-11-2023,CLOTHING,T-Shirt,-24.34,4 units,Cash,150,Female,97.36
+TXN-0118,2022-09-22,,sofa,462.11,5,Credit Card,65,M,2310.55
+,07/06/2023,FOOD,???,441.57,8,Debit Card,-5,Female,
+txn71,11/07/2023,CLOTHING,Shoes,170.45,-1,Cash,43 ans,Female,1363.6
+,03/06/2022,N/A,Comic,N/A,6,Debit Card,twelve,Male,0
+TXN-0142,01/11/2023,Sports,  Football,-419.57,999,Debit Card,N/A,NULL,2517.42
+,04/04/2022,Toys,Doll,356.33,3.5,Credit Card,NULL,Female,1068.99
+TXN-0143,12 5 2022,Toys,Doll,356.98,,PAYPAL,35,Male,
+TXN_100,17 7 2024,Beauty,SHAMPOO,186.94,one,Debit Card,54,Male,373.88
+TXN-0023,10/04/2022,Sports,Tennis Racket  ,429.5,4,credit card,30,Female,1718.0
+TXN-0018,05/06/2022,food,Mascara,,2 units,Debit Card,22,Male,998.44
+TXN-0187,13/12/2023,Toys,Car,N/A,999,credit card,-5,male,279.64
+TXN-0082,15/10/2024,Food,Bread  ,416.09,2,PayPal,59.0,Male,832.18
+TXN_67,01/06/2022,FOOD,Camera,$126.45,3,Credit Card,25,Male,0
+TXN-0153,15/04/2023,electronics,Phone,258.72,9,virement,28,male,2328.48
+TXN-0038,04/07/2023,Electroncs,Yoga Mat,999999,NULL,,18,Female,"215,22"
+TXN-0161,26/07/2022,Clothing,Jeans,,10,Credit Card,-5,Female,0
+TXN-0052,14/08/2023,FOOD,Desk,473.6,3,Debit Card,150,NULL,1420.8
+TXN-0112,17/08/2022,FOOD,Bicycle,21.57,one,PayPal,26,Female,-21.57
+TXN_175,08/12/2024,Beauty,Mascara,84.69,3,Cash,34,Male,279.48
+TXN-0021,19/09/2022,,Apple,0,3,Debit Card,52,Other,128.73
+,8 4 2024,Books,Cookbook  ,360.98,4,PayPal,,Male,1443.92
+TXN-0011,2022-06-28,Furniture,N/A,113.51,6,Credit Card,19,Male,681.06
+TXN-0033,11/11/2024,clothing,Shoes,"110,88",7,virement,49.0,Male,0
+TXN-0050,22/09/2023,Beauty,None,158.0,N/A,Cash,25,FEMALE,949.68
+TXN-0055,,food,Banana,205.87,-1,CASH,22,Other,617.61
+,16-08-2023,Books,Textbook,152.18,9,Cash,0,Female,1369.62
+TXN-0045,11/9/2022,Clothing,T-Shirt,-279.69,7,CASH,-5,Male,1957.83
+TXN-0241,10/10/2023,Food,Cheese,,5,Credit Card,??,FEMALE,2072.25
+TXN-XXXX,07/12/2022,Furniturre,Bicycle,305.65,9,Debit Card,44,Male,2750.85
+TXN_269,2/4/2022,Books,Dictionary,392.77,4,Credit Card,N/A,male,-1571.08
+TXN-0279,26/01/2023,Clothing,Jacket,448.0,4,Paypal,200,Male,1793.68
+TXN-0318,25/07/2023,Food,Milk,414.0,,nan,37,Female,414.12
+TXN-0380,12/08/2022,N/A,Lego,78.82,10,Debit Card,NULL,Female,788.2
+TXN0330,27/09/2023,N/A,nan,432.67,6,Credit Card,26,Homme,-2596.02
+TXN-0212,05/05/2024,Food,Banana,237.65,,Chèque,23,Female,1663.55
+,02/06/2024,Books,Cookbook,374.19,10 pcs,Cash,nan,Female,3741.9
+408,14-12-2022,Sports,N/A,81.32,6,PAYPAL,twelve,Female,487.92
+TXN0401,28/12/2023,Electronics,???,41.57,10,Credit Card,-5,Female,478.05
+TXN-0264,2/26/2024,Toys,Puzzle,458.98,5,Credit Card,200,Male,2294.9
+TXN-0399,2/25/2022,Food,Apple,306.03,2,Cash,,Female,612.06
+TXN-0251,21/07/2022,Beauty,Perfume,TBD,1,Credit Card,,f,109.49
+TXN-0242,20/06/2024,Electronics,  Headphones,142.69,4,Credit Card,39,f,570.76
+TXN-0275,23/10/2022,Books,None,426.06,one,Credit Card,39,Other,1278.18
+TXN-0277,25/09/2024,Electronics,,269.03,0,PayPal,23,f,2421.27
+TXN_349,26/10/2022,NULL,Apple,TBD,10,PayPal,28,Female,nan
+TXN-0282,03/10/2024,Electronics,nan,232.88,5,Debit Card,nan,Female,1164.4
+TXN-0310,12/07/2022,Furniture,N/A,TBD,9,Credit Card,44,Male,1328.49
+TXN-0280,,Furniture,Chair,191.7,9,Credit Card,45,Male,$1725.3
+TXN-0360,19/07/2023,N/A,Jacket,61.88,2,Chèque,NULL,Homme,$123.76
+TXN-0216,28/12/2024,beauté,LIPSTICK,156.74,4,N/A,59,Female,"626,96"
+TXN-0336,18/04/2023,CLOTHING,Shoes,204.27,9,Cash,68,Female,1838.43 €
+TXN-0281,28/09/2024,Furniture,Chair,200.6,,N/A,-5,Female,$1805.4
+TXN-XXXX,1/1/24,Toys,Puzzle,34.96,7,virement,19,N/A,244.72
+TXN-0265,27/03/2024,furniture,Sofa,195.29,6,CB,32,,$1171.74
+TXN-XXXX,22 8 2024,Electrnics,Jeans  ,128.07,10,Cash,65 ans,Female,1280.7
+TXN0344,,Electronics,Camera,312.53,3,cash,63,Female,937.59
+TXN-0362,20-07-2024,Clothing,Shoes,436.28,7,credit card,31,Male,3053.96
+TXN-XXXX,23/08/2024,Beauty,Lipstick,TBD,2,CASH,20,Male,458.7
+TXN-0334,9/8/2024,,Headphones,261.11,5,PayPal,0,Female,1305.55
+TXN0276,17/08/2023,Toys,Car,472.11,3.5,Cash,31,Female,1416.33
+TXN-0406,07/09/2024,beauté,T-SHIRT,81.94,3 pcs,Chèque,61,Femme,245.82
+TXN-0230,03/03/2024,beauté,Laptop,466.43,1 pcs,PAYPAL,50,Female,466.43
+txn361,20/04/2024,Electronics,Laptop,307.0,7,Crypto,26,,2150.61
+TXN_348,23/09/2024,Books,Cookbook,999999,2,Credit Card,34,Female,223.94
+TXN-0288,2022-06-22,Toys,,N/A,1,Debit Card,34,female,368.66
+TXN-0267,01/11/2024,Food,Banana,127.78,two,Paypal,70.0,Male,255.56
+383,26/12/2022,Electrnics,Shelf,281.27,one,Credit Card,40,Female,1125.08
+TXN-0300,04/02/2023,Clothing,jacket,351.71,6,Cash,55,F,2110.26 €
+TXN-0147,20/12/2022,food,Dictionary,408.01,N/A,CB,26 ans,FEMALE,4080.1
+TXN-0250,03/01/2022,Beauty,nan,461.77,9,Cash,NULL,Female,4155.93
+TXN-0403,03/13/2024,nan,Puzzle,245.27,,PayPal,200,Female,"490,54"
+378,9 6 2024,Sports,Bicycle,100.3,2,PayPal,37,Male,200.6
+TXN-0246,06/09/2023,Sports,Tennis Racket,36.0,6,Debit Card,61,Other,213.3
+TXN-0261,17/01/2022,Furniturre,Banana,N/A,N/A,credit card,,Male,83.72
+TXN-0304,8/14/2022,N/A,lego,1.56,2,nan,55,Male,3.12
+TXN_213,09/09/2023,Sports,Football,450.13,1 pcs,PayPal,-5,Male,450.13
+TXN-0400,12/04/2023,Furniture,None,211.58,0,Cash,60,female,$1269.48
+TXN-0350,06/11/2022,Electronics,Headphones,101.35,,,N/A,Homme,405.4
+TXN_308,23/5/22,NULL,Shelf,311.53,N/A,Cash,55,Male,3115.3
+TXN_236,03/13/2024,Sports,???,438.22,9,Debit Card,59,Non-binary,3943.98
+TXN-0388,20/08/2022,Electronics,Laptop,"262,71",0,Bitcoin,N/A,Male,262.71
+,14/05/2024,TOYS,Car,"371,63",9,CASH,18,Male,3344.67
+TXN-0385,03/13/2024,Books,Comic,127.61,two,Credit Card,0,Male,0
+TXN-0343,6/17/2024,Furniturre,???,199.78,,Cash,60,Male,"399,56"
+TXN0402,10/05/2023,Toys,Car,352.3,1,Credit Card,58,Femme,352.3
+TXN-0289,24/06/2022,nan,Headphones,257.14,,PayPal,51,Female,1542.84
+TXN-0210,23/09/2024,Sports,Football,77.41,3.5,Cash,,Female,232.23
+TXN-0232,17/09/2022,Furniture,Table,999999,N/A,PayPal,61,M,485.56
+TXN-0312,12/04/2024,Food,  Bread,453.96,4,CB,34,Female,1815.84
+TXN-0394,06/01/2024,Beauty,  Mascara,483.36,3,PayPal,53,FEMALE,1450.08
+234,08/03/2024,Toys,Ball,131.3,8,CB,21,Male,1050.4
+346,3-08-2023,Books,Cookbook,6.86,7,PayPal,60,Male,48.02
+TXN-0353,2024-11-12,Food,Cheese,55.18 €,999,CB,63,Female,496.62
+TXN0355,28/01/2022,Electronics,Laptop  ,N/A,5,Paypal,64,M,1619.85
+txn326,18/04/2022,Beauty,nan,236.47,1,CB,59,Male,
+387,7/9/2022,Toys,Doll,-241.27,nan,N/A,30,Male,2412.7
+,13/09/2024,Clothing,shoes,999999,999,PayPal,,Male,38.26
+TXN-XXXX,22/02/2023,Electronics,Camera,999999,,Bitcoin,25 ans,Male,3234.87
+TXN-XXXX,17/11/2023,Furniture,Chair,2.04,-1,Credit Card,22,Male,16.32
+TXN-0218,28/04/2024,Sports,  Yoga Mat,N/A,6,Crypto,18,Female,2663.4
+TXN-0373,12/08/2024,Clothing,T-Shirt,N/A,9,N/A,69,Female,$2568.87
+307,19 12 2023,Electronics,headphones,49.91,0,Credit Card,43,f,49.91
+TXN-0227,16/07/2022,nan,Laptop,440.65,nan,Cash,36,Female,3965.85
+TXN_215,13/07/2023,Furniture,Shelf,145.0,two,Bitcoin,21,Female,"1449,2"
+TXN-0369,09/02/2024,nan,Textbook,426.53,10.5,PayPal,55,Female,"4265,3"
+TXN-0238,13/04/2022,Sports,Yoga Mat,$255.56,0,Debit Card,,Male,
+TXN-0358,26/09/2023,Electrnics,Doll,439.0,3,Credit Card,28,Homme,nan
+TXN-0333,11/6/2022,Toys,Doll,264.13,10,N/A,41,M,2641.3
+TXN-0294,26/10/2023,N/A,N/A,450.79,10,debit card,21,Male,4507.9
+,11/07/2022,Furniture,Shelf,322.39,two,Debit Card,twelve,f,2901.51
+,03/13/2024,CLOTHING,Jeans,286.54,4,Chèque,NULL,Female,1146.16
+TXN-0377,1 11 2024,Beauty,Shampoo,364.67,10,Debit Card,50,Male,-3646.7
+TXN-0220,9-08-2023,Clothing,,499.76,5,Paypal,22,Male,nan
+TXN-0327,21/10/2024,books,N/A,365.12,6,Debit Card,60,Female,2190.72
+TXN-0352,11/6/2023,Books,Cookbook,free,4,Credit Card,45,N/A,1185.44
+TXN-0356,,beauté,Cheese,357.93,two,Credit Card,??,Male,3704.58
+TXN-0296,08/09/2024,Furniture,Shelf  ,339.69,1,Credit Card,60,Female,nan
+TXN-0374,12/01/2023,Sports,nan,"261,97",2,PayPal,,Female,523.94
+txn222,19/06/2023,beauty,Perfume  ,168.87,1,Cash,54,Female,168.87 €
+TXN-0209,14 12 2024,Sports,WeightsWeights,0,3,Credit Card,32,f,0
+Txn-229,03/13/2024,Clothing,JeansJeans,262.77,1,nan,31,Male,"262,77"
+244,01/04/2023,Toys,None,413.36,NULL,Debit Card,23,NULL,0
+TXN-0366,11/11/2022,Electronics,Tablet,999999,2,Debit Card,22,M,"859,96"
+TXN-0075,22 7 2023,Toys,Puzzle,999999,10,Cash,56,Male,3887.4
+TXN-0382,16/01/2024,Electronics,nan,$368.66,N/A,Credit Card,56 ans,Male,1474.64
+TXN-0287,2-09-2022,Food,  Banana,299.56,2,Credit Card,200,Male,$599.12
+TXN-0319,14/11/2023,Toys,Puzzle,310.43,nan,N/A,43,Male,2173.01
+TXN0347,03/08/2024,Sports,Football,-158.88,4,Credit Card,68,Female,635.52
+TXN-XXXX,09/07/2022,NULL,Dictionary,free,4,Debit Card,55,Male,630.92
+,08/08/2023,Sports,N/A,444.44,8,nan,58,m,3555.52
+Txn-268,28/04/2023,Clothing,Jeans,0,9,PayPal,47,nan,4184.55
+Txn-235,3/12/24,Sports,Football,269.84,2,CB,19,Homme,539.68
+TXN0239,03/13/2024,Electronics,Headphones,97.4,10,credit card,55,Male,974.0
+TXN-0257,2022-01-24,beauté,T-Shirt,46.11,4.5,Credit Card,68,Female,184.44
+TXN-0368,03/05/2023,FOOD,Banana,TBD,5,Credit Card,64,Female,2073.75
+TXN_225,25/01/2023,beauté,nan,436.0,N/A,Debit Card,57,Male,1742.48
+txn302,,Toys,None,N/A,-1,PayPal,38,Female,1826.16
+TXN_384,7/24/2022,Electronics,Camera,N/A,9,Debit Card,??,,2063.61
+TXN-0106,21/04/2024,Books,Cookbook,,NULL,Debit Card,150,Male,"22,03"
+TXN-0367,,Toys,  Lego,-470.0,3,Cash,46,f,1621.5
+TXN-XXXX,2023-07-11,Books,Cookbook,0,4,PayPal,twelve,Female,898.52
+TXN-0064,14/11/2022,Clothing,Hat,0,NULL,N/A,41,Female,
+TXN-0270,03/13/2024,Books,Comic,88.3,0,PayPal,nan,male,$618.1
+TXN-0252,28/06/2023,food,Bread,N/A,1 pcs,PayPal,61,Male,29.68
+TXN-0365,2023-10-11,Clothing,HatHat,167.25,8,Credit Card,62,Female,1338.0
+,,Clothing,Hat,N/A,N/A,credit card,38,Female,2610.0
+TXN-0407,06/11/2022,Toys,Puzzle,273.29 €,4,Debit Card,33,nan,-1093.16
+TXN-0278,01/10/2022,FURNITURE,desk,53.66,nan,PAYPAL,37,Female,N/A
+TXN_321,04/08/2024,Toys,doll,499.54,5,CB,57,Homme,2497.7
+,,Food,Cheese  ,325.53,8,Credit Card,-5,male,2604.24
+TXN-0391,2024-12-07,Books,Dictionary,395.73,5,nan,69,Female,$1978.65
+TXN-0390,,clothing,Hat,-282.1,1,Cash,48,Female,282.1 €
+TXN-0272,07/09/2024,Electronics,Headphones,421.81,10,Credit Card,nan,Male,nan
+TXN-0324,14/01/2024,Electronics,Laptop,181.35,0,N/A,60,Male,181.35
+,03/13/2024,Food,Cheese,125.45,1,CB,19,N/A,125.45 €
+Txn-224,27/03/2022,Electronics,Tablet,326.81,9,Credit Card,23,N/A,2941.29
+TXN-0258,20/11/2023,nan,Jacket  ,-219.69,9,PayPal,18,Homme,1977.21
+TXN0341,,TOYS,Bicycle,48.8,10,Debit Card,39,Female,488.0
+TXN0247,,Books,Dictionary,100.53 €,-1,cash,20,Male,301.59
+TXN-0323,27/10/2024,Toys,doll,392.1,10,PayPal,24,f,3921.0
+TXN-0305,06/01/2023,Beauty,N/A,438.71,nan,PayPal,22,Male,438.71
+TXN-XXXX,22/11/2024,TOYS,Doll,301.3,999,PayPal,55,Female,2410.4
+TXN-0291,,FURNITURE,Shelf,432.75,N/A,Cash,24,Female,3894.75
+389,15/01/2023,,,372.24,10,Credit Card,46,Female,"3722,4"
+Txn-233,,Food,Apple,"219,22",6,Debit Card,30,F,1315.32
+TXN0317,26/08/2024,Electronics,Headphones,327.29,8,Debit Card,54.0,Male,0
+TXN-0228,18/03/2024,Books,Comic,"332,49",1,Chèque,42,Female,332.49
+TXN-XXXX,09/02/2023,beauté,N/A,313.25,10,,45,Female,-3132.5
+TXN-0303,03/13/2024,TOYS,FOOTBALL,241.09,7,PayPal,38,Female,1940.77
+TXN_129,24/01/2023,Clothing,???,51.8,1,CASH,46,m,-51.8
+295,07/09/2022,Food,apple,163.0,7,Bitcoin,46,Female,
+TXN-0359,19/06/2022,Electrnics,???,347.15,3 pcs,N/A,22,Female,-1041.45
+TXN-XXXX,28/05/2024,beauté,CarCar,19.52,1 pcs,Credit Card,48,Male,"19,52"
+TXN-0253,17/05/2023,Books,Cookbook,420.92,7,Bitcoin,61,Female,-2946.44
+TXN-0221,4/18/2023,NULL,Weights,281.59,0,Credit Card,N/A,,844.77
+,25 8 2022,TOYS,Yoga Mat,-220.62,5,Debit Card,37,Female,1103.1
+TXN-XXXX,27/03/2022,Sports,Tennis Racket,"391,7",0,Cash,54,FEMALE,N/A
+290,09/03/2024,Furniture,CHAIR,273.46,7,Debit Card,20,Female,1914.22
+Txn-371,23/12/2023,Electronics,None,22.46,NULL,Cash,0,,67.38
+125,02/08/2022,Furniture,  Shelf,999999,9,Credit Card,50.0,Male,516.87
+TXN0214,14/03/2022,Sports,Tennis Racket  ,-49.6,3,Credit Card,nan,Male,148.8
+299,17/04/2024,Sports,Tennis Racket,493.11,10,Cash,47,Male,-4931.1
+TXN-0223,08/04/2022,CLOTHING,Hat,free,N/A,PayPal,46,f,1134.36 €
+,3/26/2022,N/A,Cheese,276.4,4,Cash,57,Female,1105.6
+TXN-0260,04/03/2024,food,Banana  ,65.0,2,Cash,53,Female,129.02
+,5/16/2022,Toys,nan,124.6,0,Debit Card,53,Male,N/A
+,05/09/2022,Books,Comic,TBD,6,Cash,21,Female,"1839,36"
+TXN-0396,09/11/2022,NULL,Phone,329.22,10,Debit Card,28,Female,nan
+TXN-0392,2024-05-22,Electronics,Phone  ,241.73,0,Chèque,50,Female,0
+TXN_405,24/10/2022,TOYS,Yoga Mat,11.8,7,Credit Card,N/A,Female,N/A
+TXN_211,20/03/2024,N/A,Ball,5.3,0,PayPal,41,M,21.2
+,20/08/2022,beauty,  Cream,92.87,9,PayPal,49 ans,Female,0
+TXN-0256,11/7/24,Books,Textbook  ,164.87,3,PayPal,0,Male,494.61
+TXN-0217,09/07/2023,nan,LegoLego,252.32 €,999,Credit Card,68,Female,$1513.92
+TXN-0262,26/05/2023,Electrnics,Perfume,84.96,nan,PayPal,NULL,Other,84.96
+TXN-0313,2022-12-18,Sports,  Football,0,-1,Debit Card,68,Male,1035.09
+TXN-0219,22/12/2022,Sports,nan,57.5 €,9,virement,30,f,-517.5
+TXN-0328,13/08/2023,Books,None,free,10,Credit Card,0,Male,-2812.0
+TXN-XXXX,08/11/2022,,,49.06,1,PayPal,47,m,49.06
+TXN-0315,11/24/2024,N/A,Textbook,365.12,7,PayPal,33,Female,2555.84
+TXN_283,6/3/24,Food,N/A,339.47,7,Credit Card,0,N/A,2376.29
+TXN-0231,14/10/2022,N/A,???,81.2,10,Cash,-5,Male,812.0
+TXN-0240,21/02/2022,Electronics,Headphones,-53.68,3,nan,66,FEMALE,
+TXN-0297,15/05/2023,Sports,nan,129.05,,PayPal,0,male,516.2 €
+TXN-0285,01/02/2024,Beauty,Shampoo,230.72,NULL,Credit Card,68,nan,2307.2
+TXN-0254,08/03/2024,,Car,1.56,3,Debit Card,67,FEMALE,4.68
+TXN-0393,20/06/2022,Clothing,Shoes,364.38,6,Credit Card,NULL,f,N/A
+TXN-0342,28-01-2023,books,Cookbook,429.6,6,Crypto,51,Male,2577.6 €
+TXN-0398,16/02/2023,Clothing,JACKET,0,-1,CB,68,Homme,872.2
+TXN0243,10 4 2022,Electronics,Camera,1.67,7,Cash,-5,m,-11.69
+TXN-0363,23/05/2022,nan,LEGO,0,6,Chèque,??,Male,2146.86
+TXN0314,11-06-2022,Beauty,Lipstick,266.18,999,PayPal,NULL,Male,798.54
+TXN-0273,11/28/2022,N/A,Ball,485.95,9,PayPal,46,NULL,4373.55
+txn292,28/11/2022,,Lipstick,172.86,9,PayPal,55,Female,1555.74
+TXN-0301,11/05/2022,Clothing,Jacket  ,76.37,3,Debit Card,70,Other,229.11
+Txn-370,12/10/2022,Toys,Puzzle,196.47,4,Chèque,67,Male,785.88
+TXN_274,03/13/2024,Clothing,Hat,63.99 €,10,Cash,44,Female,nan
+TXN-0376,2024-05-28,Electronics,N/A,$490.58,10,CREDIT CARD,21,Female,N/A
+txn345,02/02/2022,Clothing,T-Shirt,326.9,5,Credit Card,N/A,Female,1634.5
+TXN-0335,11/21/2024,Toys,,485.91,3,,N/A,Male,1457.73
+txn372,02/08/2023,Sports,Football,0,N/A,Cash,25,Male,2590.24
+TXN-0397,28/01/2022,Toys,Ball,397.7,0,CB,51,Male,1988.5
+TXN_351,26/07/2023,,Headphones,286.91,2,PayPal,nan,Female,573.82
+28,26/04/2022,Books,NOVEL,409.48,4,Credit Card,61,Female,1637.92
+TXN-XXXX,15/08/2022,Beauty,Lipstick,495.66,,N/A,60,Male,4956.6
+266,,Furniturre,Yoga Mat,249.56,3,Cash,200,Male,748.68
+TXN-0320,03/13/2024,Electronics,CAMERA,471.17,6,cash,48,nan,2827.02
+TXN-0337,16/09/2023,N/A,Jeans,133.27,5 pcs,Cash,-5,Female,-666.35
+TXN-0255,26/03/2022,Toys,Puzzle,197.61,7,Debit Card,twelve,m,nan
+TXN_284,25/04/2023,Electrnics,Novel,N/A,-1,Cash,58,Female,$2930.5
+263,04/01/2023,nan,Perfume,235.55,two,Debit Card,52,Other,1177.75
+TXN-0404,04/07/2023,Beauty,,-35.41,6 pcs,Cash,34,Male,244.33
+TXN-0340,7-12-2022,Toys,Ball,free,5 pcs,Cash,N/A,Male,$1047.35
+TXN-0237,2024-08-10,Toys,Ball,312.99,4,N/A,46,Female,1251.96
+TXN-0245,03/13/2024,nan,Jacket,N/A,,Credit Card,-5,Male,399.96
+TXN-0322,,Electronics,Laptop,125.92,N/A,Debit Card,18,Male,1007.36
+TXN-0331,03/13/2024,,Shelf,31.91,10,PayPal,-5,N/A,319.1
